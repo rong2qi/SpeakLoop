@@ -1,0 +1,50 @@
+# Gradle and Kotlin
+.gradle/
+.gradle-local/
+**/build/
+build/
+out/
+*.class
+
+# Android and IDE
+.idea/
+*.iml
+local.properties
+.kotlin/
+captures/
+externalNativeBuild/
+.cxx/
+
+# Signing and secrets
+*.jks
+*.keystore
+*.p12
+*.pem
+.env
+.env.*
+!.env.example
+.local/
+.toolchains/
+secrets/
+
+# Runtime data
+data/
+*.db
+*.db-shm
+*.db-wal
+*.log
+*.pid
+
+# Generated artifacts
+artifacts/
+reports/
+*.apk
+*.aab
+*.tar
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
